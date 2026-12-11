@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-CAAxsfMU.js";import{n as t,t as n}from"./Confetti-W9uB8We7.js";var r,i,a;function o(){return(o=e((()=>{t(),r={title:`Basics/Confetti`,component:n},i={},a=[`Celebration`]})))()}o();export{i as Celebration,a as __namedExportsOrder,r as default};

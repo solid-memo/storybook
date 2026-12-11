@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-CAAxsfMU.js";import{F as t,P as n}from"./iframe-p96K3bn9.js";var r,i;function a(){return(a=e((()=>{n(),t(),{fn:r}=__STORYBOOK_MODULE_TEST__,i={fn:r}})))()}export{i as n,a as t};
