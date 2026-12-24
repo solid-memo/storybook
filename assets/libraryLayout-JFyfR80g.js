@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-CAAxsfMU.js";function t(e){let t=function(e){let t=n.exec(e);return t===null?null:{base:t[1],name:t[2]}}(e);return t===null?`${e}#series`:`${t.base}index.ttl#${t.name}`}var n;function r(){return(r=e((()=>{n=/^(.*\/decks\/)([^/]+)\/v([1-9][0-9]*)\.ttl$/})))()}export{t as n,r as t};
