@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";function e(){return matchMedia(`(prefers-reduced-motion: reduce)`).matches}var n;function r(){return(r=t((()=>{n=`cubic-bezier(0.2, 0.8, 0.3, 1)`})))()}export{r as n,e as r,n as t};

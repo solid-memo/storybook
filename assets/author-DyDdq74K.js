@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";function e(t){let e=t.trim(),i=e.lastIndexOf(`<`);if(i===-1||!e.endsWith(`>`))return{name:e};let a=e.slice(i+1,-1),o=e.slice(0,i).trim();return!n.test(a)||r.test(o)?{name:e}:{name:o===``?a:o,email:a}}var n,r;function i(){return(i=t((()=>{n=/^[^\s<>@?#%&,;]+@[^\s<>@?#%&,;]+$/,r=/[\n\r\u2028\u2029]/})))()}export{e as n,i as t};

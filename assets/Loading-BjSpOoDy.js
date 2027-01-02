@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{n,t as e}from"./jsxRuntime-D9WbwUTM.js";function r({label:t}){return e(`p`,{class:`loading`,role:`status`,children:[e(i,{}),t]})}function i(){return e(`span`,{class:`loading-dots`,"aria-hidden":`true`,children:[e(`i`,{}),e(`i`,{}),e(`i`,{}),e(`i`,{})]})}function a(){return(a=t((()=>{n()})))()}export{i as n,a as r,r as t};

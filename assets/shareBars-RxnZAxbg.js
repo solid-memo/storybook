@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{i,n}from"./i18n-Bssdl_r5.js";function r({reviews:t,recalled:i}){return t===0?0:i/t*100}function e(){let{t,formatPercent:n}=i();return({reviews:i,recalled:r})=>i===0?t(`statistics.noReviewsThen`):t(`statistics.recallShare`,{percent:n(r/i),count:i})}function a(){return(a=t((()=>{n()})))()}export{r as n,e as r,a as t};

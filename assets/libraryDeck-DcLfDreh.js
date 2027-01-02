@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{n,t as e}from"./libraryLayout-gHO3v9Uj.js";function r(t){return{seriesUrl:n(t),version:`1`,releases:[{url:t,version:`1`}],themes:[],keywords:{}}}function i(){return(i=t((()=>{e()})))()}export{i as n,r as t};

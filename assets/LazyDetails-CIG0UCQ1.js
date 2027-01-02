@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{n,t as e}from"./jsxRuntime-D9WbwUTM.js";import{c as r,o}from"./hooks-xLOs86Cw.js";function a({summary:t,children:n}){let[o,a]=r(!1);return e(`details`,{open:o,onToggle:t=>a(t.currentTarget.open),children:[e(`summary`,{children:t}),o&&n]})}function i(){return(i=t((()=>{o(),n()})))()}export{i as n,a as t};

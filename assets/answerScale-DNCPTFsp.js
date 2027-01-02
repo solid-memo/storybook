@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";var e,n,r;function i(){return(i=t((()=>{e={again:1,hard:3,good:4,easy:5},n=[`again`,`hard`,`good`,`easy`],r=[0,1,2,3,4,5]})))()}export{i,e as n,r,n as t};

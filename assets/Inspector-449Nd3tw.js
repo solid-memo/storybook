@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{n,r,t as e}from"./jsxRuntime-D9WbwUTM.js";function i({id:t,text:n,prompt:i,keyed:a}){return e(r,{children:[e(`p`,{id:t,class:`chart-inspector hint`,children:n??i}),e(`p`,{class:`visually-hidden`,role:`status`,children:a?n:null})]})}function a(){return(a=t((()=>{n()})))()}export{a as n,i as t};

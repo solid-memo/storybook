@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";import{a,s}from"./jsxRuntime-D9WbwUTM.js";import{o,r}from"./hooks-xLOs86Cw.js";function e(t){window.confirm(t.text)&&t.onConfirm()}function i(){return r(n)}var n;function c(){return(c=t((()=>{s(),o(),n=a(e)})))()}export{c as n,i as r,n as t};

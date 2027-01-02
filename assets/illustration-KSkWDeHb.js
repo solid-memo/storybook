@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-CAAxsfMU.js";var e;function n(){return(n=t((()=>{e=new URL(`illustration-Cl5GAjal.svg`,import.meta.url).href})))()}export{n,e as t};
